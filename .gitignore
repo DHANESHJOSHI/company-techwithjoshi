@@ -1,40 +1,24 @@
 # dependencies
-/node_modules
-/.pnp
-.pnp.js
-
-# testing
-/coverage
+node_modules/
 
 # next.js
-/.next/
-/out/
+.next/
+.next-verify/
+out/
+build/
 
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# local env files
-.env*.local
+# local env files (NEVER commit secrets to public repo)
 .env
-.env*
-*.backup
+.env.*
 
 # vercel
-.vercel
+.vercel/
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
 
-# IDEs
-.idea
-.vscode
+# debug / OS
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
