@@ -593,36 +593,6 @@ button {
 }
 
 /* =========================================================
-   PARTNERS MARQUEE
-========================================================= */
-.partners-section {
-  background-color: var(--paper);
-  color: var(--paper-ink);
-  padding: clamp(3.5rem, 6vw, 6rem) 0;
-  overflow: hidden;
-  border-bottom: 1px solid var(--paper-line);
-}
-
-.marquee-track {
-  display: flex;
-  width: max-content;
-  gap: 18px;
-  will-change: transform;
-}
-
-.marquee-left {
-  animation: scrollMarqueeLeft 36s linear infinite;
-}
-
-.marquee-right {
-  animation: scrollMarqueeRight 40s linear infinite;
-}
-
-.partners-section:hover .marquee-track {
-  animation-play-state: paused;
-}
-
-/* =========================================================
    LET'S COLLABORATE
 ========================================================= */
 .help-cta-section {

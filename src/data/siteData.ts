@@ -378,36 +378,6 @@ export const COLLABS_DATA: CollabProject[] = [
   },
 ];
 
-export const PARTNERS_ROW_1 = [
-  "Aarya Cloud",
-  "DataFirst Labs",
-  "Nexelon Systems",
-  "SwipeSecure",
-  "ThinkDesign Studio",
-  "Connplex Digital",
-  "Adifs Unity",
-  "VR Guruz",
-  "SkyRide Mobility",
-  "Midis Enterprise",
-  "OnePurpose ESG",
-  "Zula Logistics",
-];
-
-export const PARTNERS_ROW_2 = [
-  "BharatGrid Tech",
-  "VOB Verify",
-  "Boldo Solutions",
-  "PetCare Hub",
-  "Masta Media",
-  "Shalibhadra FinTech",
-  "SpotHoles AI",
-  "Slips Pay",
-  "News Capital",
-  "CrushRoast Co",
-  "DD Digital",
-  "TechBridge UK",
-];
-
 export const NEWS_ITEMS: NewsArticle[] = [
   {
     slug: "ai-platform",
